@@ -147,7 +147,7 @@
           {
             "label": "شهرين التمت - حساب كامل",
             "value": "new",
-            "priceLYD": 120,
+            "priceLYD": 125,
             "priceLibyana": 140
           },
           {
@@ -167,6 +167,18 @@
             "value": "new",
             "priceLYD": 17,
             "priceLibyana": 20
+          },
+          {
+            "label": "اربع اشهور التمت - حساب كامل",
+            "value": "new",
+            "priceLYD": 275,
+            "priceLibyana": 0
+          },
+          {
+            "label": "ست اشهور التمت - حساب كامل",
+            "value": "new",
+            "priceLYD": 410,
+            "priceLibyana": 0
           }
         ]
       },
