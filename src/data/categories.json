@@ -183,13 +183,13 @@
           {
             "label": "شهرين التمت - نص حساب رئيسي",
             "value": "new",
-            "priceLYD": 60,
-            "priceLibyana": 60
+            "priceLYD": 65,
+            "priceLibyana": 75
           },
           {
             "label": "شهرين التمت - نص حساب تسجيل دخول",
             "value": "new",
-            "priceLYD": 70,
+            "priceLYD": 75,
             "priceLibyana": 85
           },
           {
