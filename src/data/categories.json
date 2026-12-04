@@ -17,8 +17,38 @@
           {
             "value": "300",
             "label": "300 TRY",
-            "priceLYD": 70,
-            "priceLibyana": 80
+            "priceLYD": 75,
+            "priceLibyana": 85
+          },
+          {
+            "label": "500 TRY",
+            "value": "new",
+            "priceLYD": 125,
+            "priceLibyana": 140
+          },
+          {
+            "label": "600 TRY",
+            "value": "new",
+            "priceLYD": 150,
+            "priceLibyana": 170
+          },
+          {
+            "label": "800 TRY",
+            "value": "new",
+            "priceLYD": 200,
+            "priceLibyana": 225
+          },
+          {
+            "label": "900 TRY",
+            "value": "new",
+            "priceLYD": 225,
+            "priceLibyana": 255
+          },
+          {
+            "label": "1000 TRY",
+            "value": "new",
+            "priceLYD": 250,
+            "priceLibyana": 280
           }
         ]
       },
