@@ -60,43 +60,43 @@
           {
             "value": "5",
             "label": "1 USD",
-            "priceLYD": 10,
+            "priceLYD": 11,
             "priceLibyana": 13
           },
           {
             "value": "10",
             "label": "USD 5",
-            "priceLYD": 44,
+            "priceLYD": 45,
             "priceLibyana": 54
           },
           {
             "value": "15",
             "label": "USD 10",
-            "priceLYD": 88,
+            "priceLYD": 95,
             "priceLibyana": 110
           },
           {
             "value": "20",
             "label": "15 USD",
-            "priceLYD": 130,
+            "priceLYD": 140,
             "priceLibyana": 160
           },
           {
             "value": "25",
             "label": "USD 20",
-            "priceLYD": 176,
+            "priceLYD": 190,
             "priceLibyana": 220
           },
           {
             "value": "50",
             "label": "50 USD",
-            "priceLYD": 435,
+            "priceLYD": 440,
             "priceLibyana": 0
           },
           {
             "label": "USD 100",
             "value": "new",
-            "priceLYD": 865,
+            "priceLYD": 880,
             "priceLibyana": 0
           }
         ]
@@ -177,8 +177,8 @@
           {
             "label": "شهرين التمت - حساب كامل",
             "value": "new",
-            "priceLYD": 128,
-            "priceLibyana": 150
+            "priceLYD": 125,
+            "priceLibyana": 140
           },
           {
             "label": "شهرين التمت - نص حساب رئيسي",
@@ -195,8 +195,8 @@
           {
             "label": "قيم باس التمت 21 يوم - حساب كامل ",
             "value": "new",
-            "priceLYD": 17,
-            "priceLibyana": 20
+            "priceLYD": 15,
+            "priceLibyana": 18
           },
           {
             "label": "اربع اشهور التمت - حساب كامل",
@@ -208,6 +208,12 @@
             "label": "ست اشهور التمت - حساب كامل",
             "value": "new",
             "priceLYD": 415,
+            "priceLibyana": 0
+          },
+          {
+            "label": "سنة التمت - حساب كامل ",
+            "value": "new",
+            "priceLYD": 780,
             "priceLibyana": 0
           }
         ]
@@ -221,7 +227,7 @@
             "label": "قيم باس بريميوم 14يوم - حساب كامل",
             "value": "new",
             "priceLYD": 13,
-            "priceLibyana": 18
+            "priceLibyana": 15
           }
         ]
       },
